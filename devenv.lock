@@ -3,11 +3,11 @@
     "coldlogic-devenv": {
       "flake": false,
       "locked": {
-        "lastModified": 1795825007,
-        "narHash": "sha256-ItxxLiuf2SgBTiWsJjUOt0+cd2MADr489+mB0LaXljE=",
+        "lastModified": 1795946103,
+        "narHash": "sha256-hnNG2BZuoYGZ1awFaK9NsHA+mF2X3n7anlFC2IcyUUw=",
         "owner": "coldlogicsolutions",
         "repo": "coldlogic-devenv",
-        "rev": "2a5b49c1a3848093ba8fd38c7293052f476994ae",
+        "rev": "e8501c00f57fcb3a7a6405d3a56ac7e987c88179",
         "type": "github"
       },
       "original": {
